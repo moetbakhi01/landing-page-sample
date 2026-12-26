@@ -60,7 +60,3 @@ A single-page landing experience that presents the firm, its work and its people
 
 ### Full page
 [View the full-page capture](docs/screenshots/desktop-full-page.png)
-
----
-
-GitHub: [@moetbakhi01](https://github.com/moetbakhi01)
